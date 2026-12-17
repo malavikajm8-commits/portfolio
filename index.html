@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malavika JM | BCA Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of Malavika JM, a first-year BCA student at Jain University: skills, projects, achievements and learning journey.">
+  <meta name="theme-color" content="#1C1C1C">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- "defer" makes the script run after the page has loaded -->
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- ICON SPRITE: small reusable icons. Use them with <svg class="icon"><use href="#i-name"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Malavika JM, go to top">
+        <span class="logo-mark">MJ</span>
+        <span class="logo-text">Malavika JM</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#skills" data-nav="skills">Skills</a></li>
+        <li><a href="#achievements" data-nav="achievements">Achievements</a></li>
+        <li><a href="#projects" data-nav="projects">Projects</a></li>
+        <li><a href="#certifications" data-nav="certifications">Certifications</a></li>
+        <li><a href="#activities" data-nav="activities">Activities</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle dark / light mode">
+          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <noscript>
+    <p class="noscript-msg">This portfolio uses JavaScript for its skills, projects and achievements. Please enable JavaScript to see everything.</p>
+  </noscript>
+
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home" data-nav="home">
+      <!-- Floating programming symbols (decorative only) -->
+      <div class="floating-bg" aria-hidden="true">
+        <span>&lt;/&gt;</span><span>{ }</span><span>;</span><span>01</span><span>#</span>
+        <span>def</span><span>( )</span><span>=&gt;</span><span>SQL</span><span>git</span><span>int</span><span>&lt;div&gt;</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-title">Malavika <span class="gradient-text">JM</span></h1>
+          <p class="hero-role">
+            <span class="role-static">BCA 1st-Year Student</span>
+            <span class="role-divider" aria-hidden="true">/</span>
+            <span class="typed-wrap" aria-live="off"><span id="typed"></span><span class="cursor" aria-hidden="true"></span></span>
+          </p>
+          <p class="hero-college"><span class="chip">🎓 Jain University</span><span class="chip">💻 Bachelor of Computer Applications</span></p>
+          <p class="hero-intro">
+            An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-primary" id="resumeBtn">
+              <svg class="icon"><use href="#i-download"/></svg> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-outline">View My Projects <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <ul class="social-links" aria-label="Social links">
+            <li><a href="https://github.com/your-username" data-link="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="icon fill"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+            <li><a href="https://www.linkedin.com/in/your-username" data-link="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="icon fill"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:150ms">
+          <div class="photo-frame">
+            <!-- PROFILE PHOTO: replace the src below with your own photo, e.g. src="assets/profile.jpg" -->
+            <img id="profilePhoto" class="photo"
+                 src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%23272725'/%3E%3Ccircle cx='200' cy='150' r='68' fill='%23A6A29A'/%3E%3Cpath d='M64 400c0-92 60-150 136-150s136 58 136 150z' fill='%23A6A29A'/%3E%3C/svg%3E"
+                 alt="Profile photo placeholder for Malavika JM. Replace with your own photo.">
+            <span class="photo-badge badge-top">💡 Always learning</span>
+            <span class="photo-badge badge-bottom">🚀 Building projects</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about" data-nav="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">01 · About</p>
+          <h2>A little about me</h2>
+          <p class="section-sub">A first-year student with big curiosity: learning the fundamentals, one project at a time.</p>
+        </header>
+
+        <div class="about-layout">
+          <!-- Quick facts -->
+          <aside class="card facts reveal">
+            <h3>Quick facts</h3>
+            <dl>
+              <div><dt>Name</dt><dd>Malavika JM</dd></div>
+              <div><dt>Course</dt><dd>BCA, First Year</dd></div>
+              <div><dt>University</dt><dd>Jain University</dd></div>
+              <div><dt>Focus</dt><dd>Programming &amp; Web Basics</dd></div>
+              <div><dt>Status</dt><dd><span class="status-dot"></span> Learning &amp; building</dd></div>
+            </dl>
+          </aside>
+
+          <!-- EDIT THESE CARDS: replace the text with your own story -->
+          <div class="about-grid">
+            <article class="card about-card reveal">
+              <span class="about-icon" aria-hidden="true">🎓</span>
+              <h3>Educational background</h3>
+              <p>I'm in the first year of my Bachelor of Computer Applications at Jain University, building a strong base in programming, mathematics and core computer science concepts.</p>
+            </article>
+            <article class="card about-card reveal" style="--d:80ms">
+              <span class="about-icon" aria-hidden="true">🧭</span>
+              <h3>Why I chose BCA</h3>
+              <p>I've always wondered how apps, websites and games work behind the scenes. BCA gives me a practical, hands-on path to turn that curiosity into real skills.</p>
+            </article>
+            <article class="card about-card reveal" style="--d:160ms">
+              <span class="about-icon" aria-hidden="true">🧠</span>
+              <h3>Interest in computer science</h3>
+              <p>I enjoy logical thinking and solving problems step by step. Seeing how software improves everyday life motivates me to keep learning.</p>
+            </article>
+            <article class="card about-card reveal">
+              <span class="about-icon" aria-hidden="true">⌨️</span>
+              <h3>Programming interests</h3>
+              <p>I'm exploring C, Python and Java, and enjoy creating small websites and tools with HTML, CSS and JavaScript.</p>
+            </article>
+            <article class="card about-card reveal" style="--d:80ms">
+              <span class="about-icon" aria-hidden="true">🎯</span>
+              <h3>Learning goals</h3>
+              <p>Get comfortable with data structures, learn Git and GitHub, build at least one project every semester, and take part in coding events.</p>
+            </article>
+            <article class="card about-card reveal" style="--d:160ms">
+              <span class="about-icon" aria-hidden="true">🌱</span>
+              <h3>Career aspirations</h3>
+              <p>I aim to grow into a software or web developer, stay open to areas like data, AI and cybersecurity, and gain real experience through internships in the coming years.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- ========== EDUCATION TIMELINE ========== -->
+        <div class="education" id="education">
+          <h3 class="subhead reveal">Education</h3>
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="card timeline-card">
+                <span class="timeline-date">Previous qualification</span>
+                <h4>Higher Secondary / Pre-University (Class 12)</h4>
+                <p class="placeholder-text">Add your school or college name, board and year of completion here.</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-dot is-current" aria-hidden="true"></span>
+              <div class="card timeline-card">
+                <span class="timeline-date">Present · First Year <span class="pill">Currently pursuing</span></span>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p>Jain University. Building foundations in programming, databases, networks and web development.</p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="card timeline-card">
+                <span class="timeline-date">Expected graduation</span>
+                <h4>2029</h4>
+                <p>Edit this year if your course duration differs.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section section-alt" id="skills" data-nav="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">02 · Skills</p>
+          <h2>Technical skills</h2>
+          <p class="section-sub">Beginner-level and still growing. Use <strong>Edit skills</strong> to set your real level, remove what you haven't learned yet, or add new skills. Changes are saved in your browser.</p>
+        </header>
+
+        <div class="skills-toolbar reveal">
+          <button type="button" class="btn btn-outline btn-sm" id="editSkillsBtn" aria-pressed="false">✏️ Edit skills</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="resetSkillsBtn" hidden>↺ Reset to defaults</button>
+          <ul class="level-legend" aria-label="Skill level legend">
+            <li><i style="--w:25%"></i> Just starting</li>
+            <li><i style="--w:50%"></i> Beginner</li>
+            <li><i style="--w:75%"></i> Intermediate</li>
+            <li><i style="--w:100%"></i> Confident</li>
+          </ul>
+        </div>
+
+        <!-- Skill cards are created by script.js -->
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS (featured section) ========== -->
+    <section class="section achievements-section" id="achievements" data-nav="achievements">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">03 · Achievements</p>
+          <h2 class="big-heading">My <span class="gradient-text">achievements</span></h2>
+          <p class="section-sub">Milestones from my BCA journey across academics, coding, projects, events, learning and community.</p>
+        </header>
+
+        <div class="notice reveal" role="note">
+          <strong>Sample placeholders:</strong> every card marked <em>Sample</em> is an example, not a real achievement. Replace each one with your genuine achievements in the <code>ACHIEVEMENTS</code> list in <code>js/script.js</code>.
+        </div>
+
+        <!-- Category tiles double as filters -->
+        <div class="cat-tiles" id="achCategories" role="group" aria-label="Filter achievements by category"></div>
+
+        <div class="ach-grid" id="achGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section section-alt" id="projects" data-nav="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">04 · Projects</p>
+          <h2>Things I'm building</h2>
+          <p class="section-sub">Beginner-friendly project ideas to build and learn from. Add your own GitHub and demo links as you complete them.</p>
+        </header>
+
+        <div class="filter-bar reveal" id="projectFilters" role="group" aria-label="Filter projects">
+          <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pill" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="pill" data-filter="python" aria-pressed="false">Python</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section class="section" id="certifications" data-nav="certifications">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">05 · Certifications</p>
+          <h2>Certificates &amp; courses</h2>
+          <p class="section-sub">Placeholders for certificates you earn. Click <strong>View Certificate</strong> to preview one.</p>
+        </header>
+        <div class="cert-grid" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== WORKSHOPS & ACTIVITIES ========== -->
+    <section class="section section-alt" id="activities" data-nav="activities">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">06 · Activities</p>
+          <h2>Workshops &amp; extracurriculars</h2>
+          <p class="section-sub">A timeline of the events, workshops and community work that shape my learning.</p>
+        </header>
+        <ol class="timeline alt" id="activityTimeline"></ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact" data-nav="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-eyebrow">07 · Contact</p>
+          <h2>Let's connect</h2>
+          <p class="section-sub">Questions, study-group invites or collaboration ideas are all welcome.</p>
+        </header>
+
+        <div class="contact-layout">
+          <ul class="contact-info reveal">
+            <li class="card contact-card">
+              <svg class="icon"><use href="#i-mail"/></svg>
+              <div><span class="label">Email</span><a href="mailto:your.email@example.com" data-email><span data-email-text>your.email@example.com</span></a></div>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon fill"><use href="#i-linkedin"/></svg>
+              <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/your-username" data-link="linkedin" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-username</a></div>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon fill"><use href="#i-github"/></svg>
+              <div><span class="label">GitHub</span><a href="https://github.com/your-username" data-link="github" target="_blank" rel="noopener noreferrer">github.com/your-username</a></div>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon"><use href="#i-pin"/></svg>
+              <div><span class="label">Location (optional)</span><span>Karnataka, India</span></div>
+            </li>
+          </ul>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate style="--d:120ms">
+            <h3>Send a message</h3>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError" required>
+              <p class="error-text" id="nameError" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+              <p class="error-text" id="emailError" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" aria-describedby="subjectError" required>
+              <p class="error-text" id="subjectError" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" aria-describedby="messageError" required></textarea>
+              <p class="error-text" id="messageError" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message <svg class="icon"><use href="#i-arrow"/></svg></button>
+            <p class="form-note">This site has no server. After the checks pass, your email app opens with the message ready to send.</p>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Malavika JM · BCA, Jain University</p>
+      <ul class="social-links small">
+        <li><a href="https://github.com/your-username" data-link="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg class="icon fill"><use href="#i-github"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/your-username" data-link="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg class="icon fill"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></button>
+
+  <!-- Preview window (used for certificates and achievement proof) -->
+  <dialog class="modal" id="previewModal" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close preview">&times;</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-meta" id="modalMeta"></p>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </dialog>
+
+  <!-- Small pop-up message -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
